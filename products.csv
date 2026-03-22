@@ -1,0 +1,31 @@
+product_id,product_name,category,price,description
+1,Wireless Mouse,Electronics,45.0,A reliable wireless mouse
+2,USB-C Hub,Electronics,89.9,7-in-1 USB hub
+3,Laptop Stand,Electronics,120.0,Adjustable aluminium stand
+4,Mechanical Keyboard,Electronics,299.0,
+5,Webcam HD,Electronics,199.0,1080p webcam
+6,Monitor Light,Electronics,75.5,LED monitor bar
+7,Cable Organiser,Electronics,18.0,
+8,Desk Pad,Office,55.0,Large leather desk mat
+9,Notebook A5,Office,12.5,160 pages ruled
+10,Ballpoint Pens 10pk,Office,8.99,Blue ink
+11,Sticky Notes,office,6.5,Mixed colours
+12,Stapler,Office,22.0,
+13,File Folder 5pk,OFFICE,15.0,Colour coded
+14,Whiteboard Marker,Office,14.0,4-colour set
+15,Ergonomic Chair,Furniture,1299.0,Lumbar support
+16,Standing Desk,Furniture,2499.0,Electric height adjust
+17,Bookshelf,Furniture,349.0,5-tier wood
+18,Monitor Arm,Furniture,185.0,Dual arm
+19,Drawer Unit,Furniture,249.0,3-drawer mobile
+20,Coffee Mug,Kitchen,25.0,350ml ceramic
+21,Water Bottle,Kitchen,45.0,1L stainless
+22,Snack Box Monthly,Kitchen,RM79.0,Monthly subscription
+23,Hand Sanitiser,Health,12.0,500ml pump
+24,Blue Light Glasses,Health,89.0,Anti-fatigue
+25,Posture Corrector,Health,65.0,Adjustable strap
+26,Stress Ball,Health,0,FREE
+27,Laptop Bag,Accessories,149.0,15.6 inch
+28,Phone Stand,Accessories,35.0,Adjustable
+29,Screen Cleaner,Accessories,-5.0,
+30,Gift Wrap,Accessories,10.0,Premium wrapping

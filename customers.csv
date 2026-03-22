@@ -1,0 +1,76 @@
+customer_id,first_name,last_name,email,phone,city,gender,signup_date
+1,Tan,Wei,tan.wei18@yahoo.com,,KL,Male,
+2,Nurul,Kumar,nurul.kumar84@yahoo.com,,KUALA LUMPUR,,2022-01-07
+3,Brian,Hassan,brian.hassan28@yahoo.com,+60-112556017,malacca,M,2022-12-19
+4,Siti,Tan,siti.tan49@gmail.com,,Shah alam,F,2022-02-16
+5,Raj,Lee,raj.lee49@gmail.com,017120868,penang,male,2023-11-18
+6,Farah,Nair,farah.nair49@gmail.com,,Johor bahru,Male,2024-03-05
+7,Raj,Tan,raj.tan28@yahoo.com,016279418,Kota kinabalu,F,2024-06-24
+8,Ling,Yusof,ling.yusof72@gmail.com,(018) 187-926,Kuching,Female,2022-08-13
+9,Kavitha,Osman,kavitha.osman20@yahoo.com,,Penang,female,2023-09-03
+10,Kavitha,Lim,kavitha.lim69@yahoo.com,016707197,Kuala Lumpur,Male,2023-04-10
+11,Kevin,Lim,kevin.lim39@yahoo.com,014337174,Johor Bahru,,2023-07-07
+12,Omar,Menon,omar.menon3@gmail.com,0116159230,KUALA LUMPUR,Male,2023-08-04
+13,Priya,Osman,priya.osman61@yahoo.com,(011) 985-2897,penang,M,2022-08-05
+14,Amira,Abdullah,amira.abdullah84@gmail.com,018574680,kuching,Male,2022-12-13
+15,Nadia,Chan,nadia.chan10@yahoo.com,(011) 213-0789,IPOH,M,2022-03-14
+16,Raj,Lim,raj.lim93@yahoo.com,018930103,Shah Alam,Female,2023-02-21
+17,Lim,Wei,lim.wei60@yahoo.com,0112651177,malacca,,2024-03-30
+18,Lim,Kumar,lim.kumar18@gmail.com,(011) 519-1056,Ipoh,,
+19,Chen,Chan,chen.chan70@yahoo.com,014965789,Penang,,2022-08-07
+20,Zara,Tan,,+60-118633773,JB,,2024-01-19
+21,Wong,Osman,wong.osman8@gmail.com,016261415,Johor bahru,,2023-05-30
+22,Kavitha,Hassan,,,KUALA LUMPUR,M,2022-05-03
+23,Raj,Ismail,,+60-19770838,KUALA LUMPUR,F,2023-11-17
+24,Mei,Kumar,mei.kumar83@gmail.com,0112217071,kuching,Male,2023-07-31
+25,Priya,Chan,priya.chan45@yahoo.com,+60-17199635,IPOH,F,2023-07-11
+26,Chong,Patel,chong.patel85@gmail.com,015437001,KUALA LUMPUR,Female,2023-07-21
+27,Siti,Lee,siti.lee88@yahoo.com,+60-119196204,IPOH,Male,2022-02-22
+28,Tan,Ibrahim,,015394880,Kuching,female,2023-12-24
+29,Wong,Rahman,wong.rahman89@yahoo.com,,Penang,Male,2022-05-11
+30,Chong,Wong,chong.wong32@yahoo.com,(011) 781-7881,KL,,2022-08-31
+31,Ali,Hassan,ali.hassan43@yahoo.com,+60-115163555,Malacca,female,2022-04-21
+32,Chen,Tan,chen.tan59@gmail.com,014818418,Shah Alam,male,2023-02-13
+33,Siti,Nair,siti.nair52@yahoo.com,(016) 555-772,kuching,Female,2022-09-25
+34,Nadia,Lim,nadia.lim45@yahoo.com,0119580255,Kuala Lumpur,male,2022-07-14
+35,James,Ibrahim,james.ibrahim69@yahoo.com,+60-14305700,KUALA LUMPUR,F,
+36,Omar,Chong,omar.chong93@yahoo.com,+60-17851696,KK,Female,2023-07-22
+37,Nurul,Ibrahim,nurul.ibrahim23@yahoo.com,+60-111006810,Melaka,M,2024-03-15
+38,Ravi,Chong,ravi.chong28@gmail.com,,shah alam,F,2023-11-11
+39,Priya,Kumar,priya.kumar19@gmail.com,,Kuching,female,2023-04-12
+40,Deepa,Ismail,deepa.ismail64@gmail.com,(011) 109-3026,IPOH,Male,2024-06-25
+41,Amira,Ibrahim,amira.ibrahim90@gmail.com,(011) 518-0853,Ipoh,,2022-05-17
+42,Ling,Menon,ling.menon93@yahoo.com,(011) 848-1188,Kota kinabalu,female,2023-05-02
+43,Siti,Kumar,siti.kumar36@gmail.com,+60-14934149,kuching,Male,2023-07-08
+44,Fatimah,Yusof,fatimah.yusof91@gmail.com,,ipoh,,2022-07-31
+45,Hassan,Aziz,hassan.aziz1@yahoo.com,(011) 754-2890,KUALA LUMPUR,M,2023-03-06
+46,Kevin,Chan,kevin.chan56@gmail.com,(011) 778-3308,ipoh,M,2022-05-11
+47,Omar,Aziz,omar.aziz18@yahoo.com,+60-115364698,Kuala Lumpur,male,2022-12-01
+48,Amira,Aziz,amira.aziz11@gmail.com,(011) 873-851,kuching,Male,2023-10-28
+49,Amira,Tan,amira.tan3@yahoo.com,,kuala lumpur,female,2022-08-12
+50,Farah,Lim,farah.lim96@yahoo.com,(013) 747-534,Kota Kinabalu,male,2022-01-27
+51,Nadia,Aziz,nadia.aziz76@yahoo.com,,Melaka,M,2023-12-02
+52,Brian,Wei,brian.wei85@gmail.com,016724909,KL,Male,2023-05-17
+53,Hassan,Wong,hassan.wong23@yahoo.com,,Shah alam,female,2024-03-04
+54,Ling,Ibrahim,ling.ibrahim12@gmail.com,,kuching,Male,2022-12-11
+55,Ahmad,Chong,ahmad.chong34@gmail.com,,JB,Male,2022-07-15
+56,Raj,Ibrahim,raj.ibrahim89@gmail.com,(018) 519-121,Shah alam,female,2022-08-15
+57,Farah,Kumar,farah.kumar68@gmail.com,+60-16549757,kuching,male,2022-11-10
+58,Raj,Wei,,014106298,ipoh,F,2022-10-11
+59,Nadia,Menon,nadia.menon38@gmail.com,(011) 123-7370,Kuching,Male,2022-02-16
+60,Wong,Lee,,+60-115770422,JB,Male,2022-07-08
+61,Siti,Osman,siti.osman10@gmail.com,013545556,Penang,Male,2022-11-08
+62,Wong,Ibrahim,wong.ibrahim57@gmail.com,+60-18194570,IPOH,F,2023-09-17
+63,Lim,Abdullah,lim.abdullah21@gmail.com,013626181,ipoh,female,2023-09-01
+64,Chong,Tan,chong.tan90@yahoo.com,(011) 491-6201,ipoh,M,2023-10-03
+65,Suriya,Abdullah,suriya.abdullah83@gmail.com,0113386328,Malacca,M,2022-11-11
+66,Kevin,Ismail,kevin.ismail89@gmail.com,,kuching,M,2022-03-24
+67,Kevin,Chong,,(011) 348-050,Kuching,M,2022-10-03
+68,James,Hassan,james.hassan36@gmail.com,(019) 249-789,Shah alam,male,2023-02-23
+69,Mei,Wei,mei.wei64@gmail.com,+60-11615675,johor bahru,Male,2022-11-28
+70,Chen,Menon,chen.menon7@gmail.com,,KUALA LUMPUR,male,2022-07-28
+71,Wong,Yusof,wong.yusof63@gmail.com,(015) 014-745,kuching,M,2022-01-15
+72,Hassan,Nair,hassan.nair16@yahoo.com,,Ipoh,female,2024-05-04
+73,Ahmad,Kumar,ahmad.kumar25@yahoo.com,(013) 290-229,Shah alam,,2024-03-19
+74,Raj,Lee,raj.lee49@gmail.com,017120868,penang,male,2023-11-18
+,,,,,,,

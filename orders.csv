@@ -1,0 +1,121 @@
+order_id,customer_id,order_date,shipping_date,status,payment_method
+1001,1,2024-03-26,,cancelled,e-wallet
+1002,,2024-11-01,2024-11-14,COMPLETED,Online Banking
+1003,3,2023-12-03,2023-12-10,Cancelled,online banking
+1004,4,2023-02-06,2023-02-17,refunded,Online Banking
+1005,5,2023-04-11,2023-04-13,Completed,e-wallet
+1006,6,2023-02-17,2023-02-23,Pending,online banking
+1007,7,2024-08-02,2024-08-05,pending,credit card
+1008,8,2023-09-04,2023-09-08,Cancelled,e-wallet
+1009,9,2023-01-10,2023-01-15,refunded,
+1010,10,2023-12-20,2023-12-27,Completed,Online Banking
+1011,11,2024-01-29,2024-02-05,COMPLETED ,Cash on Delivery
+1012,12,2023-10-30,,Pending,
+1013,13,2024-12-03,2024-12-13,completed,e-wallet
+1014,14,2023-08-24,2023-09-04,Pending,Debit Card
+1015,15,2024-10-04,2024-10-12,COMPLETED,Credit Card
+1016,16,2023-10-30,2023-11-03,COMPLETED,CREDIT CARD
+1017,17,2023-10-07,2023-10-21,cancelled,e-wallet
+1018,18,2023-12-13,2023-12-15,Pending,CREDIT CARD
+1019,19,2024-11-21,2024-12-04,pending,COD
+1020,20,2025-10-02,2025-10-14,Cancelled,
+1021,21,2024-01-16,2024-01-17,Cancelled,Cash on Delivery
+1022,22,2023-08-15,2023-08-23,cancelled,Online Banking
+1023,23,2023-02-08,2023-02-10,Completed,Debit Card
+1024,24,2024-01-15,2024-01-24,COMPLETED,E-Wallet
+1025,25,2024-11-01,,COMPLETED,e-wallet
+1026,26,2025-07-09,2025-07-13,Pending,online banking
+1027,27,2024-10-22,2024-10-26,cancelled,credit card
+1028,28,2023-08-06,2023-08-07,refunded,Credit Card
+1029,29,2024-08-01,2024-08-10,pending,Debit Card
+1030,30,2023-06-01,2023-06-06,pending,CREDIT CARD
+1031,31,2023-04-23,2022-12-01,Pending,online banking
+1032,32,2023-01-17,2023-01-29,pending,E-Wallet
+1033,33,2024-01-06,2024-01-15,Completed,Debit Card
+1034,34,2024-11-05,2024-11-06,completed,Credit Card
+1035,35,2023-04-21,2023-04-23,Cancelled,credit card
+1036,36,2023-10-09,2023-10-21,COMPLETED,online banking
+1037,37,2024-09-11,2024-09-13,Pending,
+1038,38,2023-08-22,2023-08-29,pending,E-Wallet
+1039,39,2024-11-12,2024-11-23,cancelled,e-wallet
+1040,40,2023-04-09,2023-04-12,Completed,COD
+1041,41,2024-02-25,2024-03-09,cancelled,E-Wallet
+1042,42,2024-09-06,2024-09-15,completed,Debit Card
+1043,43,2023-04-21,2023-04-23,refunded,Online Banking
+1044,44,2024-09-28,2024-09-29,Cancelled,Cash on Delivery
+1045,45,2025-05-20,2025-05-26,Pending,online banking
+1046,,2024-02-15,,COMPLETED,
+1047,47,2023-08-09,2023-08-12,Completed,online banking
+1048,48,2024-08-04,2024-08-07,cancelled,CREDIT CARD
+1049,49,2023-10-06,2023-10-16,completed,e-wallet
+1050,50,2023-04-27,2023-05-08,pending,
+1051,51,2024-02-09,2024-02-13,Pending,Online Banking
+1052,52,2023-10-24,2022-12-28,COMPLETED,CREDIT CARD
+1053,53,2024-11-15,2024-11-29,pending,Credit Card
+1054,54,2023-11-17,2023-11-29,refunded,
+1055,55,2023-11-29,2023-12-07,Completed,online banking
+1056,999,2024-08-26,2024-09-09,Completed,Online Banking
+1057,57,2023-06-22,,pending,
+1058,58,2023-12-24,2024-01-04,pending,CREDIT CARD
+1059,59,2023-06-27,2023-07-08,COMPLETED,credit card
+1060,60,2024-07-31,2024-08-10,refunded,
+1061,61,2024-10-04,2024-10-12,cancelled,e-wallet
+1062,62,2023-12-27,2024-01-04,Pending,Credit Card
+1063,63,2023-04-03,2023-04-11,Pending,Cash on Delivery
+1064,64,2024-08-08,2024-08-16,completed,COD
+1065,65,2023-12-18,2023-12-29,completed,CREDIT CARD
+1066,66,2024-06-20,2024-06-26,refunded,Online Banking
+1067,67,2023-02-23,2023-02-25,cancelled,online banking
+1068,68,2024-11-03,2024-11-06,Cancelled,online banking
+1069,69,2023-11-14,2023-11-21,COMPLETED,CREDIT CARD
+1070,70,2024-01-21,2024-01-24,Completed,
+1071,71,2024-03-09,2022-12-20,Completed,CREDIT CARD
+1072,72,2024-05-12,2024-05-15,cancelled,credit card
+1073,73,2024-07-06,2024-07-07,Completed,
+1074,44,2023-06-07,2023-06-20,COMPLETED,Cash on Delivery
+1075,22,2024-11-23,2024-12-03,completed,Online Banking
+1076,58,2024-04-25,2024-05-06,pending,Cash on Delivery
+1077,57,2024-05-29,2024-06-12,Pending,Debit Card
+1078,18,2024-01-16,2024-01-30,completed,COD
+1079,16,2024-06-09,2024-06-13,COMPLETED,e-wallet
+1080,45,2024-05-29,2024-05-31,Cancelled,online banking
+1081,,15/03/2024,2024-10-28,Completed,Online Banking
+1082,61,2024-04-25,2022-12-06,COMPLETED,Credit Card
+1083,33,2024-09-15,2024-09-20,COMPLETED,Debit Card
+1084,39,2024-09-29,2024-10-07,pending,Cash on Delivery
+1085,,2023-10-26,2023-10-30,pending,Cash on Delivery
+1086,54,2024-01-05,,Completed,COD
+1087,70,2024-04-26,,completed,E-Wallet
+1088,48,2023-03-11,2023-03-22,completed,credit card
+1089,43,2024-10-20,2024-10-28,cancelled,e-wallet
+1090,24,2024-04-13,,Completed,Debit Card
+1091,6,2023-11-14,2023-11-23,completed,e-wallet
+1092,33,2023-02-18,2023-02-20,pending,online banking
+1093,56,2024-01-31,2024-02-12,refunded,e-wallet
+1094,48,2024-03-10,,Pending,Cash on Delivery
+1095,24,2023-12-02,2023-12-12,cancelled,E-Wallet
+1096,22,2024-13-01,2024-01-08,cancelled,Credit Card
+1097,10,2024-11-26,2022-12-29,Cancelled,Credit Card
+1098,17,2024-08-03,,cancelled,CREDIT CARD
+1099,58,2023-03-20,2023-03-27,cancelled,online banking
+1100,36,2025-04-06,2025-04-15,Completed,credit card
+1101,34,2024-09-18,2024-09-26,refunded,Debit Card
+1102,16,2024-12-31,2025-01-11,Completed,online banking
+1103,45,2023-06-11,2023-06-22,Pending,CREDIT CARD
+1104,47,2023-05-23,2023-05-29,Completed,COD
+1105,48,2023-03-30,,COMPLETED,E-Wallet
+1106,62,2023-03-17,2023-03-19,Cancelled,e-wallet
+1107,60,2024-07-18,2024-07-21,cancelled,E-Wallet
+1108,65,2024-06-14,2024-06-20,completed,Debit Card
+1109,45,2023-09-14,2023-09-19,Pending,CREDIT CARD
+1110,39,2023-06-22,2023-06-25,Completed,
+1111,44,2023-01-30,,completed,
+1112,34,2023-02-01,2023-02-06,Cancelled,
+1113,39,2023-03-16,2023-03-23,Cancelled,e-wallet
+1114,60,2023-11-23,2023-11-30,COMPLETED,CREDIT CARD
+1115,48,2024-04-22,2024-04-25,Completed,credit card
+1116,7,2024-03-04,2024-03-07,Cancelled,online banking
+1117,41,2024-06-11,2024-06-19,COMPLETED,Credit Card
+1118,12,2023-08-09,2022-12-19,refunded,e-wallet
+1119,61,2024-03-17,2024-03-23,completed,E-Wallet
+1120,47,2023-07-19,2023-07-26,completed,COD
